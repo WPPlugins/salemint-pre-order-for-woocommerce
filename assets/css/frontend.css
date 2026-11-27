@@ -1,0 +1,19 @@
+/**
+ * Frontend styles for pre-order price display (specs 08, 13).
+ * Enqueued only when the "Distinct color" price style is selected, or
+ * when a deposit-mode product's price is rendered.
+ */
+.salemint-pre-order-price--highlight .amount {
+	color: #c0392b;
+}
+
+.salemint-pre-order-price-label {
+	font-weight: 600;
+	margin-right: 4px;
+}
+
+.salemint-pre-order-deposit-price {
+	display: block;
+	font-size: 0.75em;
+	margin-top: 4px;
+}
